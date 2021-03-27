@@ -1,0 +1,1 @@
+This app sends absolutely no data to the cloud. Your files stay on your local device and your privacy remains intact.
